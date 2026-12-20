@@ -1,0 +1,15 @@
+{
+  "log": "data/eve.json",
+  "demo_data": "data/vt_demo.json",
+  "output": "results",
+  "api_key": "",
+  "timeout": 8,
+  "min_alerts": 2,
+  "min_malicious": 1,
+  "levels": [
+    25,
+    50,
+    75
+  ],
+  "fallback_ips": []
+}

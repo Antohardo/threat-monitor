@@ -1,0 +1,51 @@
+{
+  "mode": "Демо",
+  "log_status": "ok",
+  "total_alerts": 24,
+  "ips": 6,
+  "api_responses": 6,
+  "unchecked_ips": [],
+  "threat_count": 5,
+  "threats": [
+    {
+      "ip": "192.0.2.1",
+      "alerts": 9,
+      "malicious": 7,
+      "risk_score": 95,
+      "risk_level": "Критический",
+      "action": "Уведомление и имитация блокировки"
+    },
+    {
+      "ip": "192.0.2.2",
+      "alerts": 7,
+      "malicious": 2,
+      "risk_score": 55,
+      "risk_level": "Высокий",
+      "action": "Уведомление"
+    },
+    {
+      "ip": "192.0.2.6",
+      "alerts": 1,
+      "malicious": 3,
+      "risk_score": 35,
+      "risk_level": "Средний",
+      "action": "Предупреждение"
+    },
+    {
+      "ip": "192.0.2.3",
+      "alerts": 4,
+      "malicious": 1,
+      "risk_score": 30,
+      "risk_level": "Средний",
+      "action": "Предупреждение"
+    },
+    {
+      "ip": "192.0.2.4",
+      "alerts": 2,
+      "malicious": 0,
+      "risk_score": 10,
+      "risk_level": "Низкий",
+      "action": "Запись в журнал"
+    }
+  ]
+}

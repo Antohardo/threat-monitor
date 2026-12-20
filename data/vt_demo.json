@@ -1,0 +1,68 @@
+{
+  "192.0.2.1": {
+    "data": {
+      "id": "192.0.2.1",
+      "type": "ip_address",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 7
+        }
+      }
+    }
+  },
+  "192.0.2.2": {
+    "data": {
+      "id": "192.0.2.2",
+      "type": "ip_address",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 2
+        }
+      }
+    }
+  },
+  "192.0.2.3": {
+    "data": {
+      "id": "192.0.2.3",
+      "type": "ip_address",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 1
+        }
+      }
+    }
+  },
+  "192.0.2.4": {
+    "data": {
+      "id": "192.0.2.4",
+      "type": "ip_address",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 0
+        }
+      }
+    }
+  },
+  "192.0.2.5": {
+    "data": {
+      "id": "192.0.2.5",
+      "type": "ip_address",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 0
+        }
+      }
+    }
+  },
+  "192.0.2.6": {
+    "data": {
+      "id": "192.0.2.6",
+      "type": "ip_address",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 3
+        }
+      }
+    }
+  }
+}

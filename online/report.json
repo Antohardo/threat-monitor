@@ -1,0 +1,10 @@
+{
+  "mode": "VirusTotal",
+  "log_status": "ok",
+  "total_alerts": 1,
+  "ips": 1,
+  "api_responses": 1,
+  "unchecked_ips": [],
+  "threat_count": 0,
+  "threats": []
+}
